@@ -1,0 +1,8 @@
+# Versiones probadas con Python 3.12 (sirve de 3.9 a 3.12).
+# MediaPipe 0.10.21 todavía incluye mp.solutions (las versiones recientes ya no).
+customtkinter==5.2.2
+pyserial==3.5
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+numpy==1.26.4
+pillow==11.3.0

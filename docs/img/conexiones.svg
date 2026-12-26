@@ -1,0 +1,123 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 600" width="1000" height="600" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+<rect width="1000" height="600" rx="18" fill="#f7f8fa"/>
+<text x="500" y="42" text-anchor="middle" font-size="22" font-weight="700" fill="#1f2937">Sign Glove · conexiones</text>
+<rect x="520" y="70" width="160" height="460" rx="12" fill="#1f2937"/>
+<rect x="545" y="84" width="110" height="30" rx="4" fill="#9ca3af"/>
+<text x="600.0" y="103" text-anchor="middle" font-size="10.5" font-weight="700" fill="#1f2937">ESP-WROOM-32</text>
+<text x="600.0" y="500" text-anchor="middle" font-size="22" font-weight="800" fill="#fff">ESP32</text>
+<text x="600.0" y="519" text-anchor="middle" font-size="11.5" fill="#d1d5db">DevKit (clásico)</text>
+<line x1="70" y1="123" x2="70" y2="147" stroke="#dc2626" stroke-width="3"/>
+<text x="62" y="140" text-anchor="end" font-size="13" font-weight="700" fill="#dc2626">3.3 V</text>
+<line x1="70" y1="135" x2="100" y2="135" stroke="#111827" stroke-width="2"/>
+<rect x="100" y="121" width="150" height="28" rx="14" fill="#fff" stroke="#ef4444" stroke-width="2.5"/>
+<text x="175" y="140" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Flex · Pulgar</text>
+<line x1="250" y1="135" x2="520" y2="135" stroke="#ef4444" stroke-width="2.5"/>
+<circle cx="300" cy="135" r="5" fill="#111827"/>
+<line x1="300" y1="135" x2="300" y2="145" stroke="#111827" stroke-width="2"/>
+<rect x="292" y="145" width="16" height="30" rx="2" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+<text x="314" y="165" font-size="12" font-weight="700" fill="#92400e">R</text>
+<line x1="300" y1="175" x2="300" y2="183" stroke="#111827" stroke-width="2"/>
+<line x1="282" y1="183" x2="318" y2="183" stroke="#111827" stroke-width="2"/>
+<line x1="288" y1="188" x2="312" y2="188" stroke="#111827" stroke-width="2"/>
+<line x1="294" y1="193" x2="306" y2="193" stroke="#111827" stroke-width="2"/>
+<text x="324" y="192" font-size="11.5" fill="#111827">GND</text>
+<circle cx="520" cy="135" r="5" fill="#fbbf24"/>
+<text x="532" y="139" font-size="12" fill="#f9fafb">GPIO32</text>
+<line x1="70" y1="205" x2="70" y2="229" stroke="#dc2626" stroke-width="3"/>
+<text x="62" y="222" text-anchor="end" font-size="13" font-weight="700" fill="#dc2626">3.3 V</text>
+<line x1="70" y1="217" x2="100" y2="217" stroke="#111827" stroke-width="2"/>
+<rect x="100" y="203" width="150" height="28" rx="14" fill="#fff" stroke="#f59e0b" stroke-width="2.5"/>
+<text x="175" y="222" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Flex · Índice</text>
+<line x1="250" y1="217" x2="520" y2="217" stroke="#f59e0b" stroke-width="2.5"/>
+<circle cx="300" cy="217" r="5" fill="#111827"/>
+<line x1="300" y1="217" x2="300" y2="227" stroke="#111827" stroke-width="2"/>
+<rect x="292" y="227" width="16" height="30" rx="2" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+<text x="314" y="247" font-size="12" font-weight="700" fill="#92400e">R</text>
+<line x1="300" y1="257" x2="300" y2="265" stroke="#111827" stroke-width="2"/>
+<line x1="282" y1="265" x2="318" y2="265" stroke="#111827" stroke-width="2"/>
+<line x1="288" y1="270" x2="312" y2="270" stroke="#111827" stroke-width="2"/>
+<line x1="294" y1="275" x2="306" y2="275" stroke="#111827" stroke-width="2"/>
+<text x="324" y="274" font-size="11.5" fill="#111827">GND</text>
+<circle cx="520" cy="217" r="5" fill="#fbbf24"/>
+<text x="532" y="221" font-size="12" fill="#f9fafb">GPIO33</text>
+<line x1="70" y1="287" x2="70" y2="311" stroke="#dc2626" stroke-width="3"/>
+<text x="62" y="304" text-anchor="end" font-size="13" font-weight="700" fill="#dc2626">3.3 V</text>
+<line x1="70" y1="299" x2="100" y2="299" stroke="#111827" stroke-width="2"/>
+<rect x="100" y="285" width="150" height="28" rx="14" fill="#fff" stroke="#10b981" stroke-width="2.5"/>
+<text x="175" y="304" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Flex · Medio</text>
+<line x1="250" y1="299" x2="520" y2="299" stroke="#10b981" stroke-width="2.5"/>
+<circle cx="300" cy="299" r="5" fill="#111827"/>
+<line x1="300" y1="299" x2="300" y2="309" stroke="#111827" stroke-width="2"/>
+<rect x="292" y="309" width="16" height="30" rx="2" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+<text x="314" y="329" font-size="12" font-weight="700" fill="#92400e">R</text>
+<line x1="300" y1="339" x2="300" y2="347" stroke="#111827" stroke-width="2"/>
+<line x1="282" y1="347" x2="318" y2="347" stroke="#111827" stroke-width="2"/>
+<line x1="288" y1="352" x2="312" y2="352" stroke="#111827" stroke-width="2"/>
+<line x1="294" y1="357" x2="306" y2="357" stroke="#111827" stroke-width="2"/>
+<text x="324" y="356" font-size="11.5" fill="#111827">GND</text>
+<circle cx="520" cy="299" r="5" fill="#fbbf24"/>
+<text x="532" y="303" font-size="12" fill="#f9fafb">GPIO34</text>
+<line x1="70" y1="369" x2="70" y2="393" stroke="#dc2626" stroke-width="3"/>
+<text x="62" y="386" text-anchor="end" font-size="13" font-weight="700" fill="#dc2626">3.3 V</text>
+<line x1="70" y1="381" x2="100" y2="381" stroke="#111827" stroke-width="2"/>
+<rect x="100" y="367" width="150" height="28" rx="14" fill="#fff" stroke="#3b82f6" stroke-width="2.5"/>
+<text x="175" y="386" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Flex · Anular</text>
+<line x1="250" y1="381" x2="520" y2="381" stroke="#3b82f6" stroke-width="2.5"/>
+<circle cx="300" cy="381" r="5" fill="#111827"/>
+<line x1="300" y1="381" x2="300" y2="391" stroke="#111827" stroke-width="2"/>
+<rect x="292" y="391" width="16" height="30" rx="2" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+<text x="314" y="411" font-size="12" font-weight="700" fill="#92400e">R</text>
+<line x1="300" y1="421" x2="300" y2="429" stroke="#111827" stroke-width="2"/>
+<line x1="282" y1="429" x2="318" y2="429" stroke="#111827" stroke-width="2"/>
+<line x1="288" y1="434" x2="312" y2="434" stroke="#111827" stroke-width="2"/>
+<line x1="294" y1="439" x2="306" y2="439" stroke="#111827" stroke-width="2"/>
+<text x="324" y="438" font-size="11.5" fill="#111827">GND</text>
+<circle cx="520" cy="381" r="5" fill="#fbbf24"/>
+<text x="532" y="385" font-size="12" fill="#f9fafb">GPIO35</text>
+<line x1="70" y1="451" x2="70" y2="475" stroke="#dc2626" stroke-width="3"/>
+<text x="62" y="468" text-anchor="end" font-size="13" font-weight="700" fill="#dc2626">3.3 V</text>
+<line x1="70" y1="463" x2="100" y2="463" stroke="#111827" stroke-width="2"/>
+<rect x="100" y="449" width="150" height="28" rx="14" fill="#fff" stroke="#8b5cf6" stroke-width="2.5"/>
+<text x="175" y="468" text-anchor="middle" font-size="13" font-weight="700" fill="#111827">Flex · Meñique</text>
+<line x1="250" y1="463" x2="520" y2="463" stroke="#8b5cf6" stroke-width="2.5"/>
+<circle cx="300" cy="463" r="5" fill="#111827"/>
+<line x1="300" y1="463" x2="300" y2="473" stroke="#111827" stroke-width="2"/>
+<rect x="292" y="473" width="16" height="30" rx="2" fill="#fde68a" stroke="#92400e" stroke-width="1.5"/>
+<text x="314" y="493" font-size="12" font-weight="700" fill="#92400e">R</text>
+<line x1="300" y1="503" x2="300" y2="511" stroke="#111827" stroke-width="2"/>
+<line x1="282" y1="511" x2="318" y2="511" stroke="#111827" stroke-width="2"/>
+<line x1="288" y1="516" x2="312" y2="516" stroke="#111827" stroke-width="2"/>
+<line x1="294" y1="521" x2="306" y2="521" stroke="#111827" stroke-width="2"/>
+<text x="324" y="520" font-size="11.5" fill="#111827">GND</text>
+<circle cx="520" cy="463" r="5" fill="#fbbf24"/>
+<text x="532" y="467" font-size="12" fill="#f9fafb">GPIO36 (VP)</text>
+<rect x="800" y="110" width="160" height="220" rx="10" fill="#1d4ed8"/>
+<text x="892.0" y="215" text-anchor="middle" font-size="18" font-weight="800" fill="#fff">MPU6050</text>
+<text x="892.0" y="236" text-anchor="middle" font-size="11.5" fill="#dbeafe">dirección I2C 0x68</text>
+<line x1="680" y1="150" x2="800" y2="150" stroke="#dc2626" stroke-width="2.5"/>
+<circle cx="680" cy="150" r="5" fill="#fbbf24"/><circle cx="800" cy="150" r="5" fill="#fbbf24"/>
+<text x="668" y="154" text-anchor="end" font-size="12" fill="#f9fafb">3V3</text>
+<text x="812" y="154" font-size="12" font-weight="700" fill="#fff">VCC</text>
+<line x1="680" y1="190" x2="800" y2="190" stroke="#111827" stroke-width="2.5"/>
+<circle cx="680" cy="190" r="5" fill="#fbbf24"/><circle cx="800" cy="190" r="5" fill="#fbbf24"/>
+<text x="668" y="194" text-anchor="end" font-size="12" fill="#f9fafb">GND</text>
+<text x="812" y="194" font-size="12" font-weight="700" fill="#fff">GND</text>
+<line x1="680" y1="250" x2="800" y2="250" stroke="#0891b2" stroke-width="2.5"/>
+<circle cx="680" cy="250" r="5" fill="#fbbf24"/><circle cx="800" cy="250" r="5" fill="#fbbf24"/>
+<text x="668" y="254" text-anchor="end" font-size="12" fill="#f9fafb">GPIO22 · SCL</text>
+<text x="812" y="254" font-size="12" font-weight="700" fill="#fff">SCL</text>
+<line x1="680" y1="290" x2="800" y2="290" stroke="#16a34a" stroke-width="2.5"/>
+<circle cx="680" cy="290" r="5" fill="#fbbf24"/><circle cx="800" cy="290" r="5" fill="#fbbf24"/>
+<text x="668" y="294" text-anchor="end" font-size="12" fill="#f9fafb">GPIO21 · SDA</text>
+<text x="812" y="294" font-size="12" font-weight="700" fill="#fff">SDA</text>
+<rect x="700" y="360" width="270" height="200" rx="12" fill="#fff" stroke="#d1d5db"/>
+<text x="716" y="386" font-size="14" font-weight="700" fill="#374151" xml:space="preserve">Notas</text>
+<text x="716" y="406" font-size="12.2" font-weight="400" fill="#374151" xml:space="preserve">• Cada flex forma un divisor de voltaje</text>
+<text x="716" y="426" font-size="12.2" font-weight="400" fill="#374151" xml:space="preserve">  con una resistencia fija R.</text>
+<text x="716" y="446" font-size="12.2" font-weight="400" fill="#374151" xml:space="preserve">• GPIO32–36 son del ADC1: funcionan</text>
+<text x="716" y="466" font-size="12.2" font-weight="400" fill="#374151" xml:space="preserve">  con el Bluetooth encendido.</text>
+<text x="716" y="486" font-size="12.2" font-weight="400" fill="#374151" xml:space="preserve">• GPIO34–36 son solo de entrada.</text>
+<text x="716" y="506" font-size="12.2" font-weight="400" fill="#374151" xml:space="preserve">• Si el divisor queda al revés, la</text>
+<text x="716" y="526" font-size="12.2" font-weight="400" fill="#374151" xml:space="preserve">  calibración abierta/cerrada lo compensa.</text>
+<text x="716" y="546" font-size="12.2" font-weight="400" fill="#374151" xml:space="preserve">• Bus I2C a 100 kHz.</text>
+</svg>

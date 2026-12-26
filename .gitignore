@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Datos que genera la app al usarla (calibración, señas y frases de cada usuario)
+senas_aprendidas.json
+senas_guante_mpu.json
+frases_guardadas.json
+
+# Compilación de Arduino y editores
+build/
+.vscode/
+.idea/
+
+# Sistema
+Thumbs.db
+desktop.ini
+.DS_Store
